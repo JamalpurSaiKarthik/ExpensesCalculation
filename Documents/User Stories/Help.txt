@@ -1,0 +1,101 @@
+1. Expenses tab, GetExpenses button click functionality
+2. On Successful login, redirect to GetExpenses tab
+3. In Cash Expenses - Add New is not enabled 
+4. Cash Expenses - Add data and check functionality
+5. Add New Menu Link - Expenses By Category - In this provide category and sub-category wise spent amount
+6. Month Wise, Year Wise Expenses By Category
+7. Export to excel
+8. Check with ICICI data, and for complete year 2024
+
+. Deploy to IIS and run independently
+Last Point: Home page can be modified to help page - like 
+a. what columns to be included in file upload excel
+. Check the validations in all screens
+
+
+glyphicon glyphicon-usd
+#a0aecd #000000
+
+navbar
+8aa899
+e1e2e2 - good
+7CAADC
+
+d0bdf4 - med.purple - good
+acb7ae - good
+
+text 
+#de5935
+bd1e51 - good
+ad4328
+
+Experience Technology at Its Finest.
+
+
+<body>
+
+    @* Header*@
+    <header>
+       @*  <div style="background-color: #e1e2e2;text-align:center;margin-left: 5px; margin-right: 5px; margin-bottom: 10px;">
+            <span style="color:#000000; font-family:Calibri;font-size:23px">Welcome To Expenses Calculation</span>
+        </div> *@
+        <div class="d-flex" style="background-color:#e1e2e2">
+            <div style="color:#000000; font-family:Calibri;font-size:20px;padding-top:19px;padding-left:5px;">
+            Welcome To Expenses Calculation
+        </div>
+        <div style="margin-left:150px">
+        <nav class="navbar navbar-expand-sm navbar-toggleable-sm navbar-light border-bottom box-shadow">
+            <div class="container-fluid" style="background-color:#e1e2e2;margin-left: 5px; margin-right: 5px;">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target=".navbar-collapse" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="navbar-collapse collapse d-sm-inline-flex justify-content-between">
+                    <ul class="navbar-nav flex-grow-1">
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" asp-area="" asp-controller="Home" asp-action="Index">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" asp-area="" asp-controller="FileUpload" asp-action="Index">Upload Data</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" asp-area="" asp-controller="Expenses" asp-action="Index">Expenses</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" asp-area="" asp-controller="CashExpenses" asp-action="Index">Cash Expenses</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" asp-area="" asp-controller="Category" asp-action="Search">Search By Category</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" asp-area="" asp-controller="Category" asp-action="Index">Category List</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" asp-area="" asp-controller="Category" asp-action="Expenses">Expense By Category</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" asp-area="" asp-controller="" asp-action="">Log Out</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        </div>
+        </div>
+    </header>
+    <br/>
+    @*Containet*@
+    <div class="">
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+    </div>
+
+    @*Footer*@
+   @*  <footer class="border-top footer text-muted">
+        <div class="container">
+            &copy; 2023 - ExpensesCalculation - <a asp-area="" asp-controller="Home" asp-action="Privacy">Privacy</a>
+        </div>
+    </footer> *@
+   
+</body>

@@ -1,0 +1,9 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs
+/ExpensesCalculation/.vs
+/ExpensesCalculation/ExpensesCalculation/bin
+/ExpensesCalculation/ExpensesCalculation/obj
+/ExpensesCalculation/ExpensesCalculation/Publish

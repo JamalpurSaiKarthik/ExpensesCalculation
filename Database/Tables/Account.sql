@@ -1,0 +1,24 @@
+USE [ExpensesCalc]
+GO
+
+/****** Object:  Table [dbo].[Account]    Script Date: 13-02-2024 12:58:10 ******/
+SET ANSI_NULLS ON
+GO
+
+SET QUOTED_IDENTIFIER ON
+GO
+
+DROP TABLE IF EXISTS [dbo].[Account]
+GO
+
+CREATE TABLE [dbo].[Account](
+	[AccountId] [int] NOT NULL,
+	[AccountName] [nvarchar](50) NOT NULL,
+ CONSTRAINT [PK_Account] PRIMARY KEY CLUSTERED 
+(
+	[AccountId] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
+) ON [PRIMARY]
+GO
+
+

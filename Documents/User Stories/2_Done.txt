@@ -1,0 +1,10 @@
+Make all drop downs - Year, Month & Account dynamic, fetch from DB
+1. Home Screen
+2. Expenses Grid Screen
+3. Upload Data Screen
+
+Steps:
+========
+1. Database - Create Tables, Insert Scripts, SP to fetch the data.
+2. DAL Layer - Add Methods
+3. Controller Layer -Modify the logic, remove static code.

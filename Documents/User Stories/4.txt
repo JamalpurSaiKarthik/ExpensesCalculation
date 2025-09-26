@@ -1,0 +1,46 @@
+File Upload:
+============
+1. Change the bgimg to fit the screen.
+2. Change the title to Upload or f not required remove it.
+3. Put a link for image to show the columns required or format of excel required for file upload.
+   When clicked on link, open a pop up with image.
+
+Expenses:
+=========
+1. Get Expenses button click - Ajax update data table
+2. When data loaded remove the sorting on first column - to show 26/01-25/02
+3. Modal Pop up styles - Increase width, header look and feel
+4. On Edit - client side validation -Validate()
+5. Show from date - to date, total expenditure, other items above the grid. 
+
+Cash Expenses:
+==============
+1. Add Expense - end to end testing
+2. Edit Expense - end to end testing
+3. Add Delete functionality
+4. Show the total expenditure above the grid.
+
+Search By Category:
+======================
+1. Should have Year, Month, Account and Category Drop Downs
+2. When clicked in Search - display the results and also display the total amount spent for the selected category.
+   ex: Amount Spent - 10,000
+
+Category List - Done
+=============
+Add a master table with all known categories in DB.
+Show grid on UI.
+
+Navbar:
+======
+Need to look for styles in Navbar - good look and feel.
+Horizontal sliding.
+
+Logout:
+=======
+1. Clear the session
+2. Redirect to Login Page.
+
+GitHub:
+=======
+Add the code to the Git Repo created by my gmail id.

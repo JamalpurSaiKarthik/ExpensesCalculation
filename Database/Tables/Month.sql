@@ -1,0 +1,24 @@
+USE [ExpensesCalc]
+GO
+
+/****** Object:  Table [dbo].[Month]    Script Date: 30-01-2024 23:10:20 ******/
+SET ANSI_NULLS ON
+GO
+
+SET QUOTED_IDENTIFIER ON
+GO
+
+IF OBJECT_ID('[dbo].[Month]', 'U') IS NOT NULL 
+DROP TABLE [dbo].[Month]; 
+
+CREATE TABLE [dbo].[Month](
+	[Id] [int] NOT NULL,
+	[Month] [nvarchar](15) NOT NULL,
+ CONSTRAINT [PK_Month] PRIMARY KEY CLUSTERED 
+(
+	[Id] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
+) ON [PRIMARY] 
+GO
+
+

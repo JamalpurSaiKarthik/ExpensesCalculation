@@ -1,0 +1,72 @@
+﻿@using ExpensesCalculation.Models
+@model OptionsModel
+
+@{
+    ViewData["Title"] = "Home Page";
+}
+
+<style type="text/css">
+    .bgimg {
+        background-image: url('../images/BGImg.jpg');
+        background-size: cover;
+        height: 650px;
+    }
+</style>
+
+<div style="padding-left:10px; padding-right:10px;">
+    <div class="bgimg">
+        <div class="row d-flex justify-content-center align-items-center pt-5" style="width:700px">
+            <div class="col-lg-12 col-xl-11" style="padding-top:10px">
+                <div class="card text-black" style="border-radius: 25px;">
+                    <div class="card-body p-md-5">
+                        <div class="row justify-content-center">
+                            <div> <p>Please select the Year and Month options to view the expenses data</p></div>
+
+                            <form method="post" class="mx-1 mx-md-4">
+                                <div>
+
+                                    @*Year Drop Down*@
+                                    <div style="width:300px">  
+                                        <select asp-for="Year" class="form-select"
+                                            asp-items="@(new SelectList(Model.YearList, nameof(YearModel.Id), nameof(YearModel.Year)))">
+                                            <option selected>--Select Year--</option>
+                                        </select>
+                                        <span class="text-danger" asp-validation-for="Year"></span>
+                                    </div>
+
+                                    @*Month Drop Down*@
+                                    <div style="width:300px; padding-top:20px">
+                                        <select asp-for="Month" class="form-select"
+                                                asp-items="@(new SelectList(Model.MonthList, nameof(MonthModel.Id), nameof(MonthModel.Month)))">
+                                            <option selected>Select Month</option>
+                                        </select>
+                                        <span class="text-danger" asp-validation-for="Month"></span>
+                                    </div>
+
+                                    @*Account Drop Down*@
+                                    <div style="width:300px;padding-top:20px">
+                                        <select asp-for="Account" class="form-select"
+                                                asp-items="@(new SelectList(Model.UserAccountList, nameof(UserAccountModel.AccountId), nameof(UserAccountModel.AccountName)))">
+                                            <option selected>Select Account</option>
+                                        </select>
+                                        <span class="text-danger" asp-validation-for="Account"></span>
+                                    </div>
+
+                                    @*Submit Button*@
+                                    <div style="padding-top:20px">
+                                        <button type="submit" class="btn btn-primary">Get Expenses</button>
+                                    </div>
+                                </div>
+                            </form>
+
+                            @* Div for Success/Failure Message*@
+                            <div class="text-danger"> @Html.ValidationMessage("IndexError")</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+

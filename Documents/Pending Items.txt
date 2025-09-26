@@ -1,0 +1,4 @@
+1. Make all drop downs dynamic, getch from DB
+2. Edit functionlaity on grid
+3. Save All Functionality on grid
+4. Check box functionality on grid.

@@ -1,0 +1,7 @@
+Edit and Save or Save All Functionality in the Grid
+1. Add Edit button to the grid rows
+2. Add Save, Cancel buttons once edited
+3. On Save - add logic to update the comments
+
+Try to implement Save ALL functionality - where user can edit
+multiple rows and save.

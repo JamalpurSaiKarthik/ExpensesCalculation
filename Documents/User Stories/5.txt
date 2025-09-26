@@ -1,0 +1,12 @@
+In Expenses Screen:
+======================
+1. Find a way to get the total expenditure of the month.
+	Approaches:
+	===========
+	1. Sum all Withdrawals - Sum all expenses
+
+2. Show From Date and To Date of the selected month.
+	Ex: Uploaded data from Jan 26 - Feb 25 - Date: 26/01/2024 - 25/02/2024
+
+3. Add a link for Cash Entries and redirect to Cash Expenses Screen
+

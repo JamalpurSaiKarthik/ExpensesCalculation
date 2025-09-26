@@ -1,0 +1,24 @@
+USE [ExpensesCalc]
+GO
+
+/****** Object:  Table [dbo].[Category]    Script Date: 30-01-2024 23:10:20 ******/
+SET ANSI_NULLS ON
+GO
+
+SET QUOTED_IDENTIFIER ON
+GO
+
+IF OBJECT_ID('[dbo].[Category]', 'U') IS NOT NULL 
+DROP TABLE [dbo].[Category]; 
+
+CREATE TABLE [dbo].[Category](
+	[Id] [int] NOT NULL,
+	[Category] [nvarchar](200) NOT NULL,
+ CONSTRAINT [PK_Category] PRIMARY KEY CLUSTERED 
+(
+	[Id] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
+) ON [PRIMARY] 
+GO
+
+
